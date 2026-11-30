@@ -20,12 +20,12 @@ The repository is organized into individual practice directories, each covering 
 
 | Exercise | Description |
 |---|---|
-| [Practice 1](./practice_1/) | Introduction to RobotStudio and Basic Robot Path Programming |
-| [Practice 2](./practice_2/) | Robot Path Planning and Tool Handling in RobotStudio |
-| [Practice 3](./practice_3/) | Tool Creation and Integration in RobotStudio |
-| [Practice 4](./practice_4/) | Coordinated Robot Motion and External Axis Programming in RobotStudio |
-| [Practice 5](./practice_5/) | Smart Components and Automated Workcell Simulation in RobotStudio |
-| [Practice 6](./practice_6/) | Gripper Mechanism Design and Pick-and-Place Automation in RobotStudio |
+| [Practice 1](./Practice1/) | Introduction to RobotStudio and Basic Robot Path Programming |
+| [Practice 2](./Practice2/) | Robot Path Planning and Tool Handling in RobotStudio |
+| [Practice 3](./Practice3/) | Tool Creation and Integration in RobotStudio |
+| [Practice 4](./Practice4/) | Coordinated Robot Motion and External Axis Programming in RobotStudio |
+| [Practice 5](./Practice5/) | Smart Components and Automated Workcell Simulation in RobotStudio |
+| [Practice 6](./Practice6/) | Gripper Mechanism Design and Pick-and-Place Automation in RobotStudio |
 
 ## Key Topics Covered
   1. Robot programming using RAPID.
