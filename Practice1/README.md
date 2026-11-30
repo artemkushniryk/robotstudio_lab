@@ -15,4 +15,6 @@ The practice consists of creating a table and two objects from scratch, integrat
 ## Simulation Results
 
 The following video demonstrates the execution of the programmed robot trajectories within the virtual workcell.
-[▶ Watch the simulation](https://github.com/artemkushniryk/robotstudio_lab/blob/main/Practice1/Practice1.mp4)
+https://github.com/user-attachments/assets/680d47d6-42f8-4847-a93a-9d9029f49cef
+
+
