@@ -11,3 +11,8 @@ The practice consists of creating a table and two objects from scratch, integrat
 5. Configure the robot controller.
 6. Define work objects and the coordinate systems.
 7. Create, program and simulate basic robot trajectories.
+
+## Simulation Results
+
+The following video demonstrates the execution of the programmed robot trajectories within the virtual workcell.
+[▶ Watch the simulation](https://github.com/artemkushniryk/robotstudio_lab/blob/main/Practice1/Practice1.mp4)
