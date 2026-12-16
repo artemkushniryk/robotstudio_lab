@@ -23,3 +23,7 @@ This project introduces advanced robot path programming and tool handling techni
 ## Simulation Results
 
 The following video demonstrates the execution of the programmed tool attachment and detachment operations, automatic path generation results and contour-following trajectories within the virtual workcell.
+
+https://github.com/user-attachments/assets/9ec3f5a7-d4af-4b08-90a5-f1f35cce84c6
+
+
